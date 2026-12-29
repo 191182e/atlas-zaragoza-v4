@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-12-29",
+  "crs": 25830,
+  "extent": [
+    668200,
+    4605300,
+    683500,
+    4620600
+  ],
+  "ine_secciones": 502,
+  "ine_union": "PROVISIONAL: seccionado 2024/2025 por confirmar",
+  "municipal_registros_originales": 5711,
+  "municipal_registros_2024": 2840,
+  "municipal_invalidas_excluidas": [
+    "12003047"
+  ],
+  "municipal_fuera_ambito": 232,
+  "municipal_recortadas": 2607,
+  "municipal_isv_validos": 2433,
+  "municipal_isv_sin_dato": 174,
+  "municipal_edades_codigos": 1655,
+  "municipal_edades_coincidencias_normalizadas_8_digitos": 1655,
+  "municipal_edades_no_incorporadas": "Porcentajes fuera de rango y criterio de anonimización pendiente; no reconstruir grupos omitidos",
+  "fuentes": {
+    "ine": "Zaragoza_analisis.gpkg",
+    "isv": "Manzanas_estadisticas_Zaragoza_2024.geojson.json",
+    "isv_catalogo": "https://www.zaragoza.es/web/espacio-de-datos/servicio/catalogo/4260"
+  },
+  "sha256_original_isv": "c62aada513548e532e9428ea583abf301383114b91ce529fdf0dea748dd73e51"
+}

@@ -1,0 +1,12 @@
+Atlas térmico de Zaragoza — V4 preliminar — 29/12/2026
+Estado: revisión local, no publicar. V3 sin modificación.
+
+Pruebas realizadas:
+- Compilación esbuild y comprobación de sintaxis JavaScript.
+- Validación completa de los 10 PNG socioeconómicos: cada color coincide con el valor oficial de su identificador de polígono y con los intervalos de la leyenda. Recuentos de clases y ausentes coherentes.
+- GeoPackage: 502 secciones INE provisionales y 2.607 manzanas ISV, geometrías válidas y CRS EPSG:25830.
+- Verificación de tamaños de binarios Copernicus y de la cuadrícula de visualización.
+- Prueba automatizada de carga de 10 capas socioeconómicas, renderizado estático de componentes, lectura de atributo de píxel, leyenda, atribución y dibujo combinado.
+- Comprobación HTTP de todos los archivos locales del paquete.
+- Limitación: no se pudo ejecutar un navegador gráfico local al no estar instalado su binario. No se ha comprobado interacción visual real, conectividad externa OSM ni iframe externo de UNIZAR. Comprobar en el navegador del usuario antes de publicación.
+- No se ha verificado definitivamente la correspondencia cartográfica del INE 2024/2025. No se han incorporado las tablas municipales por edad pendientes de aclaración. GeoTIFF térmicos, LCZ y GHS-POP pendientes.

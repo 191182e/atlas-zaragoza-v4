@@ -1,0 +1,237 @@
+{
+  "extent": [
+    668200,
+    4605300,
+    683500,
+    4620600
+  ],
+  "epsg": 25830,
+  "pixels": 1530,
+  "grid_rows": 153,
+  "grid_cols": 153,
+  "tcd": {
+    "source_file": "2024-01-01-00_00_2024-01-01-23_59_TCD_10m_Yearly__2018_present__TCD_(Raw).tiff",
+    "source_sha256": "9b2f10b0daab1b52cb9be83361feb5845742de62f2f7ab487b70b8b6ed2d022f",
+    "version": "01.00 (metadatos de colección; exportación RAW no identifica la revisión de tesela)",
+    "source_epsg": 32630,
+    "valid_pixels": 2340900,
+    "zero_pixels": 2213975,
+    "nodata_pixels": 0,
+    "min": 0,
+    "max": 96,
+    "mean": 3.2091
+  },
+  "urban": {
+    "source_file": "CLMS_UA_LCU_S2021_V025ha_ES005L2_ZARAGOZA_03035_V01_R01_20260831.fgb",
+    "source_sha256": "b72ad4406f9dd68990eb72e4e112bef602faf0f9b0d8e3ca8026d411834c8371",
+    "version": "V01_R01",
+    "source_epsg": 3035,
+    "features_original": 24913,
+    "features_clipped": 6943,
+    "covered_render_pixels": 2340900,
+    "polygon_area_sum_m2": 234090000.0
+  },
+  "legend": [
+    {
+      "code": "11100",
+      "label": "Tejido urbano continuo",
+      "label_original": "Continuous urban fabric (S.L. : > 80%)",
+      "color": "#800000",
+      "area_m2": 10587799.08
+    },
+    {
+      "code": "11210",
+      "label": "Tejido urbano discontinuo denso",
+      "label_original": "Discontinuous dense urban fabric (S.L. : 50% - 80%)",
+      "color": "#bf0000",
+      "area_m2": 5744220.74
+    },
+    {
+      "code": "11220",
+      "label": "Tejido urbano discontinuo de densidad media",
+      "label_original": "Discontinuous medium density urban fabric (S.L. : 30% - 50%)",
+      "color": "#ff4040",
+      "area_m2": 2189373.0
+    },
+    {
+      "code": "11230",
+      "label": "Tejido urbano discontinuo de baja densidad",
+      "label_original": "Discontinuous low density urban fabric (S.L. : 10% - 30%)",
+      "color": "#ff8080",
+      "area_m2": 3415432.92
+    },
+    {
+      "code": "11240",
+      "label": "Tejido urbano discontinuo de muy baja densidad",
+      "label_original": "Discontinuous very low density urban fabric (S.L. : < 10%)",
+      "color": "#ffbfbf",
+      "area_m2": 2581362.02
+    },
+    {
+      "code": "11300",
+      "label": "Estructuras aisladas",
+      "label_original": "Isolated structures",
+      "color": "#cc6666",
+      "area_m2": 1253742.62
+    },
+    {
+      "code": "12100",
+      "label": "Áreas industriales, comerciales, públicas, militares y privadas",
+      "label_original": "Industrial, commercial, public, military and private units",
+      "color": "#cc4df2",
+      "area_m2": 25104939.31
+    },
+    {
+      "code": "12210",
+      "label": "Vías rápidas y terrenos asociados",
+      "label_original": "Fast transit roads and associated land",
+      "color": "#959595",
+      "area_m2": 2612295.86
+    },
+    {
+      "code": "12220",
+      "label": "Otras vías y terrenos asociados",
+      "label_original": "Other roads and associated land",
+      "color": "#b3b3b3",
+      "area_m2": 15899843.25
+    },
+    {
+      "code": "12230",
+      "label": "Ferrocarriles y terrenos asociados",
+      "label_original": "Railways and associated land",
+      "color": "#595959",
+      "area_m2": 1677301.09
+    },
+    {
+      "code": "13100",
+      "label": "Extracción minera y vertederos",
+      "label_original": "Mineral extraction and dump sites",
+      "color": "#734d37",
+      "area_m2": 4267492.74
+    },
+    {
+      "code": "13300",
+      "label": "Obras en construcción",
+      "label_original": "Construction sites",
+      "color": "#b9a56e",
+      "area_m2": 3712203.42
+    },
+    {
+      "code": "13400",
+      "label": "Terrenos sin uso actual",
+      "label_original": "Land without current use",
+      "color": "#874545",
+      "area_m2": 5869009.15
+    },
+    {
+      "code": "14110",
+      "label": "Zonas verdes urbanas · acceso público",
+      "label_original": "Green urban areas (Public access)",
+      "color": "#8cdc00",
+      "area_m2": 6225501.57
+    },
+    {
+      "code": "14120",
+      "label": "Zonas verdes urbanas · acceso privado",
+      "label_original": "Green urban areas (Private access)",
+      "color": "#74b800",
+      "area_m2": 211101.05
+    },
+    {
+      "code": "14130",
+      "label": "Zonas verdes urbanas · acceso desconocido",
+      "label_original": "Green urban areas (Unknown access conditions)",
+      "color": "#5a8f00",
+      "area_m2": 49719.29
+    },
+    {
+      "code": "14200",
+      "label": "Instalaciones deportivas y de ocio",
+      "label_original": "Sports and leisure facilities",
+      "color": "#afd2a5",
+      "area_m2": 3246485.21
+    },
+    {
+      "code": "21000",
+      "label": "Tierras de cultivo anual",
+      "label_original": "Arable land (annual crops)",
+      "color": "#ffffa8",
+      "area_m2": 66996749.71
+    },
+    {
+      "code": "22000",
+      "label": "Cultivos permanentes",
+      "label_original": "Permanent crops (vineyards, fruit trees, olive groves)",
+      "color": "#f2a64d",
+      "area_m2": 224538.76
+    },
+    {
+      "code": "23000",
+      "label": "Pastos",
+      "label_original": "Pastures",
+      "color": "#e6e64d",
+      "area_m2": 15286159.39
+    },
+    {
+      "code": "31000",
+      "label": "Bosques",
+      "label_original": "Forests",
+      "color": "#008c00",
+      "area_m2": 7490373.27
+    },
+    {
+      "code": "32000",
+      "label": "Vegetación herbácea",
+      "label_original": "Herbaceous vegetation associations (natural grassland, moors...)",
+      "color": "#ccf24d",
+      "area_m2": 45813481.9
+    },
+    {
+      "code": "33000",
+      "label": "Espacios abiertos con poca o ninguna vegetación",
+      "label_original": "Open spaces with little or no vegetation (beaches, dunes, bare rocks, glaciers)",
+      "color": "#ccffcc",
+      "area_m2": 58834.3
+    },
+    {
+      "code": "40000",
+      "label": "Humedales",
+      "label_original": "Wetlands",
+      "color": "#a6a6ff",
+      "area_m2": 50040.8
+    },
+    {
+      "code": "50000",
+      "label": "Agua",
+      "label_original": "Water",
+      "color": "#80f2e6",
+      "area_m2": 3521999.54
+    }
+  ],
+  "tree_legend": [
+    {
+      "label": "0 %",
+      "color": "#f1f0e9"
+    },
+    {
+      "label": "1–20 %",
+      "color": "#dce9b9"
+    },
+    {
+      "label": "21–40 %",
+      "color": "#a8d18c"
+    },
+    {
+      "label": "41–60 %",
+      "color": "#69a969"
+    },
+    {
+      "label": "61–80 %",
+      "color": "#337e4f"
+    },
+    {
+      "label": "81–100 %",
+      "color": "#144c36"
+    }
+  ]
+}

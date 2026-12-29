@@ -1,0 +1,21 @@
+{
+  "name": "arbolado-urbano-zaragoza",
+  "version": "4.0.0-pre.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "lucide-react": "1.31.0",
+    "ol": "10.11.0",
+    "proj4": "2.23.1",
+    "geotiff": "3.1.0-beta.0",
+    "fflate": "0.8.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0"
+  }
+}
